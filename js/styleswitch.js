@@ -85,7 +85,7 @@ export class StyleSwitcher {
 	}
 
 	static _getDefaultStyleDayNight () {
-		if (window.matchMedia("(prefers-color-scheme: dark)").matches) return StyleSwitcher._STYLE_NIGHT;
+		if (window.matchMedia("(prefers-color-scheme: dark)").matches) return StyleSwitcher._STYLE_DAY;
 		return StyleSwitcher._STYLE_DAY;
 	}
 
